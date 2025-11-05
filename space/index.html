@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Live ISS Tracker</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+
+  <h1>🛰️ Live ISS Tracker</h1>
+  <p>Real-time location of International Space Station</p>
+
+  <div id="map"></div>
+
+  <h2>📡 Live Stream from ISS</h2>
+  <iframe width="80%" height="400" 
+  src="https://www.youtube.com/embed/86YLFOog4GM?autoplay=1&mute=1" 
+  frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+  <h2>👨‍🚀 Astronauts Currently on the ISS</h2>
+  <div id="astronauts"></div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  
+  <!-- Day/Night Shadow -->
+  <script src="https://unpkg.com/leaflet.terminator"></script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
